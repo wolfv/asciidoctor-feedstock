@@ -192,4 +192,5 @@ Feedstock Maintainers
 =====================
 
 * [@awvwgk](https://github.com/awvwgk/)
+* [@conda-forge/ruby](https://github.com/orgs/conda-forge/teams/ruby/)
 
